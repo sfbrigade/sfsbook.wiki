@@ -1,3 +1,3 @@
 # Research 
-* Research Guidelines
+* [Research Guidelines](https://github.com/sfbrigade/stop-violence/wiki/Research-Guidelines)
 * Research Guides
