@@ -1,0 +1,1 @@
+Things you need to know before you conduct research with people. 
