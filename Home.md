@@ -5,9 +5,9 @@ We're using this to post notes and similar things.
 
 ## Email Skeleton ##
 
-Hello <name>,
+Hello THEIR NAME,
 
-My name is <sender>, and I'm reaching out to you on behalf of Code for San Francisco. Code for SF aims find ways to improve the City and County of San Francisco using community, technology, and of course the people of San Francisco themselves.
+My name is YOUR NAME, and I'm reaching out to you on behalf of Code for San Francisco. Code for SF aims find ways to improve the City and County of San Francisco using community, technology, and of course the people of San Francisco themselves.
 
 I'm reaching out to you today because our #StopViolenceAgainstWomen task force wants to help. We hoped to learn from your intimate expertise to help guide our efforts in this space.
 
@@ -15,4 +15,4 @@ I'm reaching out to you today because our #StopViolenceAgainstWomen task force w
 
 Thank you,
 
-<sender>
+YOUR NAME
