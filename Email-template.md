@@ -1,7 +1,7 @@
 ## Email Skeleton ##
 This is to help get y'all started with the outreach.
 
-> Hello THEIR NAME,
+> Hello RECIPIENT'S NAME,
 >
 > My name is YOUR NAME, and I'm reaching out to you on behalf of Code for San Francisco. Code for SF aims find ways to improve the City and County of San Francisco using community, technology, and of course the people of San Francisco themselves.
 >
