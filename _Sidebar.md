@@ -1,3 +1,7 @@
+# Design
+## Product plan
+* [Site Map](https://github.com/sfbrigade/stop-violence/wiki/Site-Map)
+
 # Research 
 ## Project Research Tools
 * [Research Guidelines](https://github.com/sfbrigade/stop-violence/wiki/Research-Guidelines)
