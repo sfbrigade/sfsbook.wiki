@@ -1,6 +1,7 @@
 # Design
 ## Product plan
-* [Site Map](https://github.com/sfbrigade/stop-violence/wiki/Site-Map)
+* [Simple Site Map](https://github.com/sfbrigade/stop-violence/wiki/Site-Map)
+* [Major Task Flows](https://github.com/sfbrigade/sfsbook/wiki/Major-Task-Flows)
 
 # Research 
 ## Project Research Tools
